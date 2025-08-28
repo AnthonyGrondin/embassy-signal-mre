@@ -1,0 +1,14 @@
+[package]
+name = "embassy-signal-mre"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+critical-section = { version = "1.2.0", features = ["std"] }
+embassy-executor = { version = "0.9.0", features = ["arch-std", "executor-thread"] }
+embassy-futures = "0.1.2"
+embassy-sync = "0.7.2"
+embassy-time = { version = "0.5.0", features = ["std"] }
+portable-atomic = "1.11.1"
+portable-atomic-util = { version = "0.2.4", features = ["std", "alloc"] }
+static_cell = "2.1.1"
